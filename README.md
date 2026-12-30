@@ -40,9 +40,7 @@ Because the app uses `fetch()` against external APIs and is designed to be serve
 - **Icon Class Modifiers:** Mapped weather icon types explicitly (`rainy`, `snowy`, `foggy`, `stormy`) instead of appending a raw `y` suffix.
 - **Resilient Event Wiring:** Added null guards for optional toggle elements (`#theme-toggle`, `#unit-toggle`, `#search-form`).
 
-## Troubleshooting
 
-- **Stray number (e.g., `7`) in DevTools Console:** The app code does not log `7`. If you see a numeric badge next to a console entry, check for repeated logs, browser extensions, or Live Server injections—and test in an Incognito window to isolate extensions.
 
 ## License
 
